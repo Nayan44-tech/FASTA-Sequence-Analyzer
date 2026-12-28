@@ -1,0 +1,2 @@
+sequence_id,length,gc_count,gc_percent,A_count,A_percent,C_count,C_percent,G_count,G_percent,T_count,T_percent,U_count,U_percent,N_count,N_percent,other_count,other_percent
+"NC_045512.2_excerpt SARS-CoV-2 isolate Wuhan-Hu-1 reference genome, first 210 nt excerpt",210,89,42.381,54,25.7143,50,23.8095,39,18.5714,67,31.9048,0,0.0,0,0.0,0,0.0
